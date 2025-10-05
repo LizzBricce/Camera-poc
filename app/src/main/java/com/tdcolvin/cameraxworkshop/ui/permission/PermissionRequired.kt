@@ -32,7 +32,7 @@ fun PermissionRequiredScreen(modifier: Modifier = Modifier, permission: String, 
             modifier = modifier.align(Alignment.Center),
             onClick = { launcher.launch(permission) }
         ) {
-            Text("Grant camera permission")
+            Text("Permitir uso da camera")
         }
     }
 }
